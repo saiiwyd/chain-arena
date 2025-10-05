@@ -1,0 +1,51 @@
+{
+  "name": "Paladin Knight",
+  "description": "A holy knight with superior defensive capabilities and divine powers. These paladins serve the light and protect the innocent with unwavering devotion.",
+  "image": "ipfs://QmPaladinKnightImage",
+  "attributes": [
+    {
+      "trait_type": "Character Type",
+      "value": "Paladin Knight"
+    },
+    {
+      "trait_type": "Attack",
+      "value": 80,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Defense",
+      "value": 90,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 50,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Level",
+      "value": 1,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Experience",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Light"
+    },
+    {
+      "trait_type": "Special Ability",
+      "value": "Divine Shield"
+    }
+  ],
+  "external_url": "https://chainquest-game.com/character/5",
+  "background_color": "FFD700",
+  "animation_url": "ipfs://QmPaladinKnightAnimation"
+}

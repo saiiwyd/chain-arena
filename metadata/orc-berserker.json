@@ -1,0 +1,51 @@
+{
+  "name": "Orc Berserker",
+  "description": "A fierce and powerful orc warrior with massive attack and defense capabilities. These berserkers enter battle with unmatched ferocity and strength.",
+  "image": "ipfs://QmOrcBerserkerImage",
+  "attributes": [
+    {
+      "trait_type": "Character Type",
+      "value": "Orc Berserker"
+    },
+    {
+      "trait_type": "Attack",
+      "value": 95,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Defense",
+      "value": 80,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 45,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Level",
+      "value": 1,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Experience",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Earth"
+    },
+    {
+      "trait_type": "Special Ability",
+      "value": "Berserker Rage"
+    }
+  ],
+  "external_url": "https://chainquest-game.com/character/3",
+  "background_color": "8B4513",
+  "animation_url": "ipfs://QmOrcBerserkerAnimation"
+}

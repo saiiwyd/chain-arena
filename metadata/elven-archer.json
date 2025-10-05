@@ -1,0 +1,51 @@
+{
+  "name": "Elven Archer",
+  "description": "A swift and agile elven archer with exceptional speed and precision. Masters of the forest, these archers can strike from great distances with deadly accuracy.",
+  "image": "ipfs://QmElvenArcherImage",
+  "attributes": [
+    {
+      "trait_type": "Character Type",
+      "value": "Elven Archer"
+    },
+    {
+      "trait_type": "Attack",
+      "value": 75,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Defense",
+      "value": 55,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 90,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Level",
+      "value": 1,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Experience",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Wind"
+    },
+    {
+      "trait_type": "Special Ability",
+      "value": "Precision Shot"
+    }
+  ],
+  "external_url": "https://chainquest-game.com/character/2",
+  "background_color": "4ECDC4",
+  "animation_url": "ipfs://QmElvenArcherAnimation"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Dragon Warrior",
+  "description": "A legendary dragon warrior with high attack power and mystical abilities. Born from the ancient dragon clans, this warrior possesses incredible strength and fire magic.",
+  "image": "ipfs://QmDragonWarriorImage",
+  "attributes": [
+    {
+      "trait_type": "Character Type",
+      "value": "Dragon Warrior"
+    },
+    {
+      "trait_type": "Attack",
+      "value": 85,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Defense",
+      "value": 70,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 60,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Level",
+      "value": 1,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Experience",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Fire"
+    },
+    {
+      "trait_type": "Special Ability",
+      "value": "Dragon Breath"
+    }
+  ],
+  "external_url": "https://chainquest-game.com/character/1",
+  "background_color": "FF6B35",
+  "animation_url": "ipfs://QmDragonWarriorAnimation"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Mage Scholar",
+  "description": "A wise and knowledgeable mage with balanced magical abilities. These scholars have studied ancient arcane arts and can manipulate the elements with precision.",
+  "image": "ipfs://QmMageScholarImage",
+  "attributes": [
+    {
+      "trait_type": "Character Type",
+      "value": "Mage Scholar"
+    },
+    {
+      "trait_type": "Attack",
+      "value": 70,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Defense",
+      "value": 60,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Speed",
+      "value": 75,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Level",
+      "value": 1,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Experience",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Arcane"
+    },
+    {
+      "trait_type": "Special Ability",
+      "value": "Arcane Blast"
+    }
+  ],
+  "external_url": "https://chainquest-game.com/character/4",
+  "background_color": "9B59B6",
+  "animation_url": "ipfs://QmMageScholarAnimation"
+}
